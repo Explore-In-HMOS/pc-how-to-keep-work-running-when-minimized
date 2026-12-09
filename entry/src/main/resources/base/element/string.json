@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "How To Keep Work Running When Minimized"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "How To Keep Work Running When Minimized"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Background Work"
+    },
+    {
+      "name": "background_reason",
+      "value": "Keep an export running while the window is minimized"
+    }
+  ]
+}
